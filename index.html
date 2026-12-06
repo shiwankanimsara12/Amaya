@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8d9ef">
+  <meta name="description" content="A tiny magical world made with love for Amaya.">
+  <title>Amaya's Living Little World 🍄💗</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="sky-glow"></div>
+  <div class="sparkle-field" id="sparkles" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Amaya's Living Little World home">
+      <span class="brand-mushroom">🍄</span>
+      <span><strong>Amaya's</strong><small>Living Little World</small></span>
+    </a>
+    <div class="top-actions">
+      <button class="pill-button" id="musicBtn" type="button">♫ <span>Music Off</span></button>
+      <button class="pill-button active" id="dayBtn" type="button">☀️ Day</button>
+      <button class="pill-button" id="nightBtn" type="button">🌙 Night</button>
+    </div>
+  </header>
+
+  <main class="world">
+    <section class="intro">
+      <p class="eyebrow">A tiny world… just for you ♡</p>
+      <h1>Hey, Amaya! <span>💗</span></h1>
+      <p class="intro-copy">Your own little corner of magic, smiles and cuddles.</p>
+      <div class="love-note">
+        <span class="note-pin">♡</span>
+        <p>Hey Amaya… 💗<br>I made this tiny world just for you. Even if it's just a little website, I want you to know how special you are to me.</p>
+        <small>— Yours, always ♡</small>
+      </div>
+      <div class="left-decor" aria-hidden="true"><span>🌷</span><span>🦋</span><span>🍄</span></div>
+    </section>
+
+    <section class="character-panel" aria-label="Interactive Amaya character">
+      <div class="speech-bubble" id="speechBubble" aria-live="polite">
+        <span id="dialogue">Heyyy! 🥺💗</span>
+        <small id="subDialogue">Are you looking at me?</small>
+      </div>
+      <div class="character-wrap" id="characterWrap">
+        <div class="halo"></div>
+        <div class="character" id="character" role="button" tabindex="0" aria-label="Tap Amaya to make her smile">
+          <img src="assets/amaya-character.png" alt="A cute illustrated character inspired by Amaya" draggable="false">
+          <span class="eye-blink eye-left"></span>
+          <span class="eye-blink eye-right"></span>
+          <span class="cheek-glow cheek-left"></span>
+          <span class="cheek-glow cheek-right"></span>
+          <span class="mouth-talk"></span>
+        </div>
+        <div class="ground-shadow"></div>
+      </div>
+      <div class="character-caption"><span class="online-dot"></span> Amaya is here with you</div>
+      <div class="quick-actions">
+        <button class="round-action hug" id="hugBtn" type="button"><span>♡</span><b>Give me<br>a hug</b></button>
+        <button class="round-action talk" id="talkBtn" type="button"><span>💬</span><b>Talk<br>to me</b></button>
+        <button class="round-action surprise" id="surpriseBtn" type="button"><span>🎁</span><b>Surprise<br>me</b></button>
+        <button class="round-action heart" id="heartBtn" type="button"><span>💗</span><b>Send<br>love</b></button>
+      </div>
+    </section>
+
+    <aside class="side-panel">
+      <div class="panel-card expression-card">
+        <h2>♡ My expressions</h2>
+        <div class="expression-grid">
+          <button data-mood="happy"><span>😊</span><small>Happy</small></button>
+          <button data-mood="blush"><span>🥰</span><small>Blush</small></button>
+          <button data-mood="surprised"><span>😮</span><small>Surprised</small></button>
+          <button data-mood="sad"><span>🥺</span><small>Sad</small></button>
+          <button data-mood="angry"><span>😤</span><small>Grumpy</small></button>
+          <button data-mood="sleepy"><span>😴</span><small>Sleepy</small></button>
+        </div>
+      </div>
+      <div class="mini-message" id="miniMessage">
+        <span class="mini-heart">💞</span>
+        <p>Don't forget to<br><strong>smile today!</strong></p>
+      </div>
+      <div class="panel-card secret-card">
+        <button id="secretBtn" type="button">⭐ Secret mode</button>
+        <p id="secretHint">Psst… there is a little secret here.</p>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="bottom-bar">
+    <div class="footer-icons"><span>🏡</span><span>🌸</span><span>🎮</span><span>⚙️</span></div>
+    <div class="voice-bar">
+      <span>♡</span><p id="voiceText">You're my favourite person! ♡</p>
+      <div class="voice-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      <button id="micBtn" type="button" aria-label="Speak message">🎙️</button>
+    </div>
+    <span class="footer-note">Made with love for Amaya 🍄</span>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
